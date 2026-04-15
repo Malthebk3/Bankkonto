@@ -1,0 +1,14 @@
+/Users/malthebk/Documents/Data og kommunikationsuddannelsen/H1/Bankkonto/bin/Debug/net9.0/Bankkonto
+/Users/malthebk/Documents/Data og kommunikationsuddannelsen/H1/Bankkonto/bin/Debug/net9.0/Bankkonto.deps.json
+/Users/malthebk/Documents/Data og kommunikationsuddannelsen/H1/Bankkonto/bin/Debug/net9.0/Bankkonto.runtimeconfig.json
+/Users/malthebk/Documents/Data og kommunikationsuddannelsen/H1/Bankkonto/bin/Debug/net9.0/Bankkonto.dll
+/Users/malthebk/Documents/Data og kommunikationsuddannelsen/H1/Bankkonto/bin/Debug/net9.0/Bankkonto.pdb
+/Users/malthebk/Documents/Data og kommunikationsuddannelsen/H1/Bankkonto/obj/Debug/net9.0/Bankkonto.GeneratedMSBuildEditorConfig.editorconfig
+/Users/malthebk/Documents/Data og kommunikationsuddannelsen/H1/Bankkonto/obj/Debug/net9.0/Bankkonto.AssemblyInfoInputs.cache
+/Users/malthebk/Documents/Data og kommunikationsuddannelsen/H1/Bankkonto/obj/Debug/net9.0/Bankkonto.AssemblyInfo.cs
+/Users/malthebk/Documents/Data og kommunikationsuddannelsen/H1/Bankkonto/obj/Debug/net9.0/Bankkonto.csproj.CoreCompileInputs.cache
+/Users/malthebk/Documents/Data og kommunikationsuddannelsen/H1/Bankkonto/obj/Debug/net9.0/Bankkonto.dll
+/Users/malthebk/Documents/Data og kommunikationsuddannelsen/H1/Bankkonto/obj/Debug/net9.0/refint/Bankkonto.dll
+/Users/malthebk/Documents/Data og kommunikationsuddannelsen/H1/Bankkonto/obj/Debug/net9.0/Bankkonto.pdb
+/Users/malthebk/Documents/Data og kommunikationsuddannelsen/H1/Bankkonto/obj/Debug/net9.0/Bankkonto.genruntimeconfig.cache
+/Users/malthebk/Documents/Data og kommunikationsuddannelsen/H1/Bankkonto/obj/Debug/net9.0/ref/Bankkonto.dll
